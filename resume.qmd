@@ -19,12 +19,12 @@ A sophomore studying Public Health with a minor in Data Science.
 
 ### Specialized in
 
-Python, SQL, Polars, Evaluating health programs
+Python, SQL, Polars, Evaluating health programs,and R
 
 
 ### Research interests
 
-Epidemology, How sickness spreads, and how probability and data intersect
+Epidemiology, how sickness spreads, and how probability and data intersect
 
 
 ## Education
